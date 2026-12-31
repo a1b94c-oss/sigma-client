@@ -1,0 +1,1 @@
+{"required":true,"package":"x.mixin","compatibilityLevel":"JAVA_21","client":["GameMixin","FireMixin","HandMixin"],"injectors":{"defaultRequire":1}}
